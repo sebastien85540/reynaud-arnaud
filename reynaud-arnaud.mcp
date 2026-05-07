@@ -1,0 +1,134 @@
+{
+  "project_name": "refonte_site_reynaud_arnaud",
+  "version": "1.0.0",
+  "description": "Refonte complète du site vitrine de la SARL Reynaud Arnaud en utilisant l'existant, avec une charte graphique modernisée et des pages structurées.",
+  "source_url": "https://www.reynaud-arnaud.fr",
+
+  "identity": {
+    "company_name": "SARL Reynaud Arnaud",
+    "sector": "Maçonnerie, rénovation, couverture, aménagements extérieurs",
+    "location": "Les Sables-d'Olonne, Vendée",
+    "phone": "06 74 52 65 63",
+    "values": [
+      "Travail de qualité",
+      "Respect des délais",
+      "Savoir-faire artisanal",
+      "Accompagnement client"
+    ]
+  },
+
+  "design_guidelines": {
+    "color_palette": {
+      "primary": "#1F3A5F",
+      "secondary": "#4A5A70",
+      "accent": "#C9B79C",
+      "neutral_dark": "#2B2B2B",
+      "neutral_light": "#F5F5F5"
+    },
+    "avoid_colors": [
+      "Rouge vif (#FF0000)",
+      "Couleurs trop saturées"
+    ],
+    "typography": {
+      "titles": "Montserrat, sans-serif",
+      "body": "Open Sans, sans-serif"
+    },
+    "style": [
+      "Moderne",
+      "Sobre",
+      "Professionnel",
+      "Confiance et stabilité"
+    ],
+    "images": "Réutiliser les photos existantes du site source. Prévoir optimisation WebP."
+  },
+
+  "site_structure": {
+    "pages": [
+      {
+        "id": "home",
+        "title": "Accueil",
+        "sections": [
+          "Hero avec photo de chantier",
+          "Présentation rapide de l'entreprise",
+          "Services principaux",
+          "Zone d'intervention",
+          "Bouton contact"
+        ]
+      },
+      {
+        "id": "services",
+        "title": "Nos prestations",
+        "sections": [
+          "Maçonnerie générale",
+          "Rénovation",
+          "Couverture",
+          "Aménagements extérieurs",
+          "Photos de réalisations"
+        ]
+      },
+      {
+        "id": "about",
+        "title": "À propos",
+        "sections": [
+          "Histoire de l'entreprise",
+          "Valeurs",
+          "Savoir-faire",
+          "Engagements"
+        ]
+      },
+      {
+        "id": "gallery",
+        "title": "Réalisations",
+        "sections": [
+          "Galerie photos classée par catégorie",
+          "Avant / Après si possible"
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "sections": [
+          "Formulaire de contact",
+          "Téléphone",
+          "Adresse",
+          "Horaires"
+        ]
+      },
+      {
+        "id": "legal",
+        "title": "Mentions légales",
+        "sections": [
+          "Informations légales",
+          "Responsable de publication",
+          "Hébergement",
+          "Propriété intellectuelle"
+        ]
+      }
+    ]
+  },
+
+  "technical_requirements": {
+    "type": "Site vitrine statique",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "animations": ["AOS", "Transitions CSS légères"],
+    "hosting": "GitHub Pages",
+    "contact_form": "Formspree ou équivalent sans backend",
+    "seo": [
+      "Balises meta",
+      "Titres H1/H2 structurés",
+      "Sitemap.xml",
+      "Robots.txt",
+      "Données structurées LocalBusiness"
+    ]
+  },
+
+  "instructions_for_copilot": [
+    "Générer du code propre, lisible et commenté.",
+    "Respecter la palette de couleurs définie.",
+    "Ne pas réutiliser le rouge agressif du site original.",
+    "Optimiser les images pour le web.",
+    "Créer une structure responsive mobile-first.",
+    "Ne pas inventer de nouveaux services non présents sur le site source.",
+    "Proposer des améliorations UX si pertinentes."
+  ]
+}
